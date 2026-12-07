@@ -121,6 +121,11 @@
       "name": "xboxlive",
       "description": "CDN for xboxlive",
       "domain_files": ["xboxlive.txt"]
+    },
+    {
+      "name": "mozilla",
+      "description": "CDN for mozilla",
+      "domain_files": ["mozilla.txt"]
     }
   ]
 }
